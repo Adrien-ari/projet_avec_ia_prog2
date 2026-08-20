@@ -10,6 +10,7 @@ import java.time.Instant;
 @Getter
 public class Transaction {
     private String id;
+    private String accountId;
     private Instant createdAt;
     private TransactionType transactionType;
     private BigDecimal amount;
